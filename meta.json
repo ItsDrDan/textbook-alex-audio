@@ -1,0 +1,16 @@
+{
+  "title": "Recordings for CHEM 3B: Properties and Reactions Edition",
+  "author": "Dr. Dan (ItsDrDan)",
+  "course": "CHEM 3B",
+  "description": "Section recordings and player for the Properties and Reactions Edition on LibreTexts.",
+  "status": "working",
+  "display": false,
+  "kind": "not a study game: keep off the Study Hub and the FCC-Chem/tools catalog",
+  "provides": [
+    {
+      "what": "Read-aloud recordings of all 131 sections of the CHEM 3B Properties and Reactions Edition (one computer voice), with topics and the spoken words",
+      "where": "audio/, listen.html",
+      "use": "listen.html?s=3.13 inside each LibreTexts section; made by Study Games/CHEM 3B audio sample/tools"
+    }
+  ]
+}
